@@ -1,4 +1,4 @@
 ---
-title: "Posts by Category"
+title: "Books"
 permalink: /books/
 ---
