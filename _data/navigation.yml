@@ -9,16 +9,3 @@ main:
     url: /books/
   - title: "Projects"
     url: /projects/
-main:
-  - title: "Home"
-    url: /
-  - title: "About"
-    url: /about/
-  - title: "Hobbies"
-    url: /hobbies/
-  - title: "Books"
-    url: /books/
-  - title: "Projects"
-    url: /projects/
-  - title: "Timeline"
-    url: /timeline/
