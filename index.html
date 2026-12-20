@@ -2,10 +2,178 @@
 layout: splash
 permalink: /
 author_profile: false
-header:
-  overlay_color: "#111111"
 ---
 
-## Welcome!
+<style>
+  .home-hero {
+    text-align: center;
+    padding: 65px 20px 45px;
+  }
 
-Hi, I'm Luv! Welcome to my personal website.
+  .home-hero h1 {
+    font-size: 3em;
+    margin-bottom: 15px;
+  }
+
+  .home-hero p {
+    font-size: 1.15em;
+    opacity: 0.85;
+    max-width: 700px;
+    margin: 0 auto 25px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .home-button {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 2px solid #00ff99;
+    border-radius: 8px;
+    color: #00ff99 !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    transition: 0.2s ease;
+  }
+
+  .home-button.primary {
+    background: #00ff99;
+    color: #111111 !important;
+  }
+
+  .home-button:hover {
+    background: #00ff99;
+    color: #111111 !important;
+    transform: translateY(-3px);
+  }
+
+  .section-heading {
+    text-align: center;
+    margin: 45px 0 25px;
+  }
+
+  .home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto 50px;
+  }
+
+  .home-card {
+    display: block;
+    padding: 28px;
+    border: 1px solid #444444;
+    border-radius: 12px;
+    color: inherit !important;
+    text-decoration: none !important;
+    transition: 0.25s ease;
+  }
+
+  .home-card:hover {
+    border-color: #00ff99;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0, 255, 153, 0.15);
+  }
+
+  .home-card i {
+    font-size: 1.8em;
+    color: #00ff99;
+    margin-bottom: 15px;
+  }
+
+  .home-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.3em;
+  }
+
+  .home-card p {
+    margin: 0;
+    font-size: 0.9em;
+    opacity: 0.8;
+  }
+
+  @media (max-width: 600px) {
+    .home-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .home-hero h1 {
+      font-size: 2.2em;
+    }
+
+    .home-hero {
+      padding: 40px 10px;
+    }
+  }
+</style>
+
+<section class="home-hero">
+  <h1>Hi, I'm Luv Mehta!</h1>
+
+  <p>
+    Welcome to my website! Explore my hobbies, discover
+    what I'm reading, and check out my latest projects
+    and creations.
+  </p>
+
+  <div class="hero-buttons">
+    <a href="{{ '/projects/' | relative_url }}"
+       class="home-button primary">
+      <i class="fas fa-rocket"></i>
+      Explore My Work
+    </a>
+
+    <a href="{{ '/about/' | relative_url }}"
+       class="home-button">
+      <i class="fas fa-user"></i>
+      About Me
+    </a>
+  </div>
+</section>
+
+<h2 class="section-heading">Explore My World</h2>
+
+<div class="home-grid">
+
+  <a href="{{ '/about/' | relative_url }}"
+     class="home-card">
+    <i class="fas fa-user"></i>
+    <h3>About Me</h3>
+    <p>
+      Get to know me, my interests, and what inspires me.
+    </p>
+  </a>
+
+  <a href="{{ '/hobbies/' | relative_url }}"
+     class="home-card">
+    <i class="fas fa-gamepad"></i>
+    <h3>Hobbies</h3>
+    <p>
+      Discover the activities and things I enjoy doing.
+    </p>
+  </a>
+
+  <a href="{{ '/books/' | relative_url }}"
+     class="home-card">
+    <i class="fas fa-book-open"></i>
+    <h3>Books</h3>
+    <p>
+      Explore the books I'm reading and my favorites.
+    </p>
+  </a>
+
+  <a href="{{ '/projects/' | relative_url }}"
+     class="home-card">
+    <i class="fas fa-rocket"></i>
+    <h3>Projects</h3>
+    <p>
+      Discover my projects, ideas, and creations.
+    </p>
+  </a>
+
+</div>
