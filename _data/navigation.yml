@@ -9,3 +9,5 @@ main:
     url: /books/
   - title: "Projects"
     url: /projects/
+  - title: "Timeline"
+    url: /timeline/
