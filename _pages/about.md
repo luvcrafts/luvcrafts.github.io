@@ -30,4 +30,4 @@ Write about what you want to learn and accomplish.
 
 Write about why you decided to create your own website.
 
-## about me
+## About me
