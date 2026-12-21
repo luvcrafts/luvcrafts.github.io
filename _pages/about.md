@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Timeline"
-permalink: /timeline/
+title: "About"
+permalink: /about/
 author_profile: false
 ---
 
