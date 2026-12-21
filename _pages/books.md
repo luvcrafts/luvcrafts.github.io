@@ -5,10 +5,22 @@ permalink: /books/
 author_profile: false
 ---
 
+<style>
+  .book-link {
+    color: #00ff99 !important;
+    text-decoration: none !important;
+  }
+
+  .book-link:hover {
+    color: #00ff99 !important;
+    text-decoration: underline !important;
+  }
+</style>
+
 Welcome to my Books page! Here, I share what I'm reading, my favorite books, and my personal book reviews.
 
-## [Currently Reading](/books/currently-reading/)
+## <a class="book-link" href="/books/currently-reading/">Currently Reading</a>
 
-## [My Favorite Books](/books/favorite-books/)
+## <a class="book-link" href="/books/favorite-books/">My Favorite Books</a>
 
-## [Books I've Finished](/books/finished-books/)
+## <a class="book-link" href="/books/finished-books/">Books I've Finished</a>
