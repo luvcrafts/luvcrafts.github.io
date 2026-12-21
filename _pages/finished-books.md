@@ -15,10 +15,6 @@ Here are the books I have finished reading.
 
 **Date Finished:** Month, Year
 
-**Rating:** ⭐⭐⭐⭐⭐
-
-**My Review:**
-
 Write what you thought about the book.
 
 ---
@@ -28,9 +24,5 @@ Write what you thought about the book.
 **Author:** Author's Name
 
 **Date Finished:** Month, Year
-
-**Rating:** ⭐⭐⭐⭐⭐
-
-**My Review:**
 
 Write what you thought about the book.
