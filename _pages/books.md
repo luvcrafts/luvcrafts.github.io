@@ -7,5 +7,5 @@ my favorite books, and my personal book reviews.
 
 ##   My Favorite Books
 
-##  Books i'v finished
+##  Books I'v finished
 
