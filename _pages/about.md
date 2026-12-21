@@ -12,8 +12,6 @@ author_profile: false
 - Created my personal website using GitHub Pages and Minimal Mistakes.
 
 
-## Hi, I'm Luv Mehta!
-
 
 ## About me
 
