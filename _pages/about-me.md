@@ -7,10 +7,8 @@ author_profile: false
 
 <a href="/about/" style="color: #00ff99 !important; text-decoration: none;">← Back to About</a>
 
-## About Me
+Hi, I'm Luv Mehta!
 
-Write your first paragraph here.
+I enjoy learning new things, exploring technology, playing sports, reading, and working on creative projects.
 
-Write your second paragraph here.
-
-Write your third paragraph here.
+This website is a place where I can share my interests, experiences, and achievements.
