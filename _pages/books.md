@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Website Timeline"
-permalink: /timeline/
+title: "Books"
+permalink: /books/
 author_profile: false
 ---
 
