@@ -15,7 +15,7 @@ Here are the books I have finished reading.
 
 **Date Finished:** Month, Year
 
-Write what you thought about the book.
+
 
 ---
 
@@ -25,4 +25,4 @@ Write what you thought about the book.
 
 **Date Finished:** Month, Year
 
-Write what you thought about the book.
+
