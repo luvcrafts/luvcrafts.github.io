@@ -13,8 +13,5 @@ Here are the books I am currently reading.
 
 **Author:** Author's Name
 
-**Reading Progress:** 0%
 
-**My Thoughts:**
 
-Write what you think about the book so far.
