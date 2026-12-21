@@ -13,11 +13,6 @@ Here are some of my favorite books!
 
 **Author:** Author's Name
 
-**Rating:** ⭐⭐⭐⭐⭐
-
-**Why I Like This Book:**
-
-Write why this is one of your favorite books.
 
 ---
 
@@ -25,8 +20,4 @@ Write why this is one of your favorite books.
 
 **Author:** Author's Name
 
-**Rating:** ⭐⭐⭐⭐⭐
 
-**Why I Like This Book:**
-
-Write your thoughts about this book.
