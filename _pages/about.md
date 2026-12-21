@@ -5,14 +5,28 @@ permalink: /about/
 author_profile: false
 ---
 
+<style>
+  .about-link {
+    color: #00ff99 !important;
+    text-decoration: none !important;
+  }
+
+  .about-link:hover {
+    color: #00ff99 !important;
+    text-decoration: underline !important;
+  }
+</style>
+
 ## Hi, I'm Luv Mehta!
 
-## [About Me](/about/about-me/)
+## <a class="about-link" href="/about/about-me/">About Me</a>
 
-## [My Interests](/about/interests/)
+## <a class="about-link" href="/about/interests/">My Interests</a>
 
-## [Things I Enjoy](/about/things-i-enjoy/)
+## <a class="about-link" href="/about/things-i-enjoy/">Things I Enjoy</a>
 
-## [My Goals](/about/goals/)
+## <a class="about-link" href="/about/goals/">My Goals</a>
 
-## [Why I Created This Website](/about/why-this-website/)
+## <a class="about-link" href="/about/why-this-website/">Why I Created This Website</a>
+
+
