@@ -14,6 +14,9 @@ author_profile: false
 
 ## Hi, I'm Luv Mehta!
 
+
+## About me
+
 ## My Interests
 
 ## Things I Enjoy
@@ -22,4 +25,4 @@ author_profile: false
 
 ## Why I Created This Website
 
-## About me
+## What I'm learning
