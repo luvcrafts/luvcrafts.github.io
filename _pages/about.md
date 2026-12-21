@@ -5,21 +5,14 @@ permalink: /about/
 author_profile: false
 ---
 
-## 2026
+## Hi, I'm Luv Mehta!
 
-### December 20
-
-- Created my personal website using GitHub Pages and Minimal Mistakes.
-
-
-
+## [About Me](/about/about-me/)
 
 ## [My Interests](/about/interests/)
 
-## Things I Enjoy
+## [Things I Enjoy](/about/things-i-enjoy/)
 
-## My Goals
+## [My Goals](/about/goals/)
 
-## Why I Created This Website
-
-## What I'm learning
+## [Why I Created This Website](/about/why-this-website/)
