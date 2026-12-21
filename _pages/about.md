@@ -45,4 +45,5 @@ author_profile: false
   <a class="page-card" href="/about/things-i-enjoy/">Things I Enjoy</a>
   <a class="page-card" href="/about/goals/">My Goals</a>
   <a class="page-card" href="/about/why-this-website/">Why I Created This Website</a>
+  <a class="page-card" href="/about/what-im-learning/">What I'm Learning</a>
 </div>
