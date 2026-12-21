@@ -13,9 +13,8 @@ author_profile: false
 
 
 
-## About me
 
-## My Interests
+## [My Interests](/about/interests/)
 
 ## Things I Enjoy
 
