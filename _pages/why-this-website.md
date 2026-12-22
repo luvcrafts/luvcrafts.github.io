@@ -9,7 +9,7 @@ author_profile: false
 
 ## My Inspiration
 
-when my brother created his own website https://www.premmehta.com/ that inspired me
+when my brother created his own website that inspired me
 
 ## My Purpose
 
