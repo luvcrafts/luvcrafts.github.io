@@ -152,8 +152,19 @@ author_profile: false
     <span class="timeline-step">Now</span>
     <h2>Continuing to Build</h2>
     <p>
-      I am continuing to improve my website,
+      I  continued to improve my website,
       explore new ideas, and create new projects.
+    </p>
+  </div>
+
+</div>
+
+
+  <div class="timeline-item">
+    <span class="timeline-step">Now</span>
+    <h2>Continuing to Build</h2>
+    <p>
+ I started putting the information in my webstite to read
     </p>
   </div>
 
