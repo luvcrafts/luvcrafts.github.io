@@ -9,12 +9,12 @@ author_profile: false
 
 ## My Inspiration
 
-Write about what inspired you to create your website.
+when my brother created his own website https://www.premmehta.com/ that inspired me
 
 ## My Purpose
 
-Write about what you want to share on your website.
+so when i get older I remember my childhood and other people will know my interests and about me and will get inspired
 
 ## My Future Plans
+to make my website better and add entertaining things
 
-Write about what you would like to add to your website in the future.
