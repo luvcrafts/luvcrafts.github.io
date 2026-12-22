@@ -9,9 +9,13 @@ author_profile: false
 
 Here are the books I am currently reading.
 
-## Book Title
+## Book Title: Unstopable Us
 
-**Author:** Author's Name
+**Author:** Author's Name: Yuval Noah Harari
+
+The Unstoppable Us series by Yuval Noah Harari explores the history of humankind and how Humans took over the world, 
+how enemies become friends, and how the world is't fair.
+
 
 
 
