@@ -17,12 +17,5 @@ Here are the books I have finished reading.
 
 Harry potter is about about the wizarding world where the main character "Harry Potter" faces many dangers while learning magic in the Hogwarts School Of Witch Craft and Wizardry.
 
----
-
-## Book Title
-
-**Author:** Author's Name
-
-**Date Finished:** Month, Year
 
 
