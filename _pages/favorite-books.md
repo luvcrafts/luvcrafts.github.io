@@ -11,7 +11,7 @@ Here are some of my favorite books!
 
 ## Book Title: Harry Potter
 
-**Author:** Author's Name: J.K. Rowling
+**Author:**  J.K. Rowling
 
 Harry potter is about about the wizarding world where the main character "Harry Potter" faces many dangers while learning magic in the Hogwarts School Of Witch Craft and Wizardry.
 
