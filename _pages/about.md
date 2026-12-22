@@ -35,7 +35,7 @@ author_profile: false
 
 <div class="about-grid">
   <a class="about-card" href="/about/about-me/">About Me</a>
-  <a class="about-card" href="/about/interests/">My Interests</a>
+  <a class="about-card" href="/hobbies/">My Interests</a>
   <a class="about-card" href="/about/things-i-enjoy/">Things I Enjoy</a>
   <a class="about-card" href="/about/goals/">My Goals</a>
   <a class="about-card" href="/about/why-this-website/">Why I Created This Website</a>
