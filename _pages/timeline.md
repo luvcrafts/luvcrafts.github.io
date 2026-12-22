@@ -151,6 +151,16 @@ author_profile: false
   </div>
 
   <div class="timeline-item">
+    <span class="timeline-step">Step 8</span>
+    <h2>Starting the Information</h2>
+    <p>
+      I started adding information to my website so
+      visitors could read and learn more about me,
+      my interests, hobbies, and projects.
+    </p>
+  </div>
+
+  <div class="timeline-item">
     <span class="timeline-step">Now</span>
     <h2>Continuing to Build</h2>
     <p>
