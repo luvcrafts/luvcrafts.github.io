@@ -7,4 +7,4 @@ author_profile: false
 
 <a href="/hobbies/" style="color: #00ff99 !important; text-decoration: none;">← Back to Hobbies</a>
 
-
+* I like to play cricket and also watch it on tv. My favorite position is batter, and my favorite team is India. I like cricket because it is fun and I get to move a lot*
