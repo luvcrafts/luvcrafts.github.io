@@ -9,7 +9,7 @@ author_profile: false
 
 ## Academic Achievements:10
 
-certificates called filo awards from my school Odessy Charter School and from other acimies
+certificates called filo awards from my school Odessy Charter School and from other acadimies
 
 ## Sports Achievements:7
 
