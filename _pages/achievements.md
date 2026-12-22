@@ -7,12 +7,13 @@ author_profile: false
 
 <a href="/about/" style="color: #00ff99 !important; text-decoration: none;">← Back to About</a>
 
-## Academic Achievements
+## Academic Achievements:10
 
-## Sports Achievements
+certificates called filo awards from my school Odessy Charter School and from other acimies
 
-## Coding Achievements
+## Sports Achievements:7
 
-## Awards & Certificates
+4 from swim classes 3 from soccer classes
 
-## Personal Milestones
+## total Awards & Certificates:17
+
