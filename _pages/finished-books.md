@@ -11,7 +11,7 @@ Here are the books I have finished reading.
 
 ## Book Title: Harry Potter
 
-**Author:** Author's Name: J.K. Rowling
+**Author:**  J.K. Rowling
 
 **Date Finished:** July, 2026
 
