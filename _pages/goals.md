@@ -8,13 +8,12 @@ author_profile: false
 <a href="/about/" style="color: #00ff99 !important; text-decoration: none;">← Back to About</a>
 
 ## My Goals
+- in my swim classes get to the next level before the year ends
 
-Write about what you want to accomplish.
+- finish typing.com before the end of January
 
-## Short-Term Goals
+- learn to code and become a programer 
 
-Write about what you want to achieve soon.
+- win the nobel prize when I get older
 
-## Long-Term Goals
-
-Write about what you want to achieve in the future.
+- when I grow up become a wealthy and rich person
