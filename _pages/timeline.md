@@ -149,7 +149,7 @@ author_profile: false
   </div>
 
   <div class="timeline-item">
-    <span class="timeline-step">Now</span>
+    <span class="timeline-step">Step 8</span>
     <h2>Continuing to Build</h2>
     <p>
       I  continued to improve my website,
