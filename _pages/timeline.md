@@ -8,7 +8,8 @@ author_profile: false
 <style>
   .website-timeline {
     position: relative;
-    border-left: 3px solid #00ff99;
+    display: flow-root;
+    border-left: 3px solid #ffffff;
     margin: 40px 0 40px 15px;
     padding-left: 30px;
   }
@@ -29,14 +30,13 @@ author_profile: false
     left: -40px;
     width: 15px;
     height: 15px;
-    background: #00ff99;
+    background: #ffffff;
     border-radius: 50%;
-    box-shadow: 0 0 10px rgba(0,255,153,0.5);
+    box-shadow: 0 0 10px rgba(255,255,255,0.4);
   }
 
   .timeline-item:hover {
-    border-color: #00ff99;
-    box-shadow: 0 0 20px rgba(0,255,153,0.4);
+    border-color: #ffffff;
     transform: translateY(-3px);
   }
 
@@ -149,22 +149,11 @@ author_profile: false
   </div>
 
   <div class="timeline-item">
-    <span class="timeline-step">Step 8</span>
-    <h2>Continuing to Build</h2>
-    <p>
-      I  continued to improve my website,
-      explore new ideas, and create new projects.
-    </p>
-  </div>
-
-</div>
-
-
-  <div class="timeline-item">
     <span class="timeline-step">Now</span>
     <h2>Continuing to Build</h2>
     <p>
- I started putting the information in my webstite to read
+      I am continuing to improve my website,
+      explore new ideas, and create new projects.
     </p>
   </div>
 
