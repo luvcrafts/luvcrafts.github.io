@@ -58,3 +58,10 @@ author_profile: false
   </p>
   <a class="project-button" href="https://github.com/app-lab-studios" target="_blank" rel="noopener noreferrer">Visit my project →</a>
 </div>
+<div class="project-card">
+  <h2>Our Universe</h2>
+  <p>
+    Our Universe is an astronomy book I am writing to explore the wonders of space and help readers discover the fascinating science behind our universe.
+  </p>
+  <span class="project-button">Coming Soon</span>
+</div>
