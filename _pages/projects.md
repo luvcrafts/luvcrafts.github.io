@@ -30,17 +30,24 @@ author_profile: false
 
   .project-card p {
     color: #ffffff !important;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
   }
 
-  .project-link {
-    color: #00ff99 !important;
+  .project-button {
+    display: inline-block;
+    background: #00ff99;
+    color: #000000 !important;
+    padding: 12px 22px;
+    border-radius: 8px;
     font-weight: bold;
     text-decoration: none !important;
+    transition: all 0.3s ease;
   }
 
-  .project-link:hover {
-    text-decoration: underline !important;
+  .project-button:hover {
+    background: #00cc7a;
+    box-shadow: 0 0 15px rgba(0, 255, 153, 0.6);
+    transform: translateY(-2px);
   }
 </style>
 
@@ -49,5 +56,5 @@ author_profile: false
   <p>
     Nexas/Nexassora is an AI-powered productivity app designed to help users organize tasks, manage ideas, and simplify their daily activities using an intelligent AI assistant.
   </p>
-  <a class="project-link" href="https://github.com/app-lab-studios" target="_blank" rel="noopener noreferrer">Explore Project →</a>
+  <a class="project-button" href="https://github.com/app-lab-studios" target="_blank" rel="noopener noreferrer">Visit App Lab Studios →</a>
 </div>
