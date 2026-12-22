@@ -9,15 +9,12 @@ author_profile: false
 
 Here are some of my favorite books!
 
-## Book Title
+## Book Title: Harry Potter
 
-**Author:** Author's Name
+**Author:** Author's Name: J.K. Rowling
+
+Harry potter is about about the wizarding world where the main character "Harry Potter" faces many dangers while learning magic in the Hogwarts School Of Witch Craft and Wizardry.
 
 
----
-
-## Book Title
-
-**Author:** Author's Name
 
 
