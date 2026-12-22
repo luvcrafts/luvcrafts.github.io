@@ -9,7 +9,7 @@ author_profile: false
   .website-timeline {
     position: relative;
     display: flow-root;
-    border-left: 3px solid #ffffff;
+    border-left: 3px solid #00ff99;
     margin: 40px 0 40px 15px;
     padding-left: 30px;
   }
@@ -30,18 +30,18 @@ author_profile: false
     left: -40px;
     width: 15px;
     height: 15px;
-    background: #ffffff;
+    background: #00ff99;
     border-radius: 50%;
-    box-shadow: 0 0 10px rgba(255,255,255,0.4);
+    box-shadow: 0 0 10px rgba(0,255,153,0.4);
   }
 
   .timeline-item:hover {
-    border-color: #ffffff;
+    border-color: #00ff99;
     transform: translateY(-3px);
   }
 
   .timeline-step {
-    color: #ffffff;
+    color: #00ff99;
     font-size: 0.85em;
     font-weight: bold;
     text-transform: uppercase;
@@ -49,6 +49,7 @@ author_profile: false
   }
 
   .timeline-item h2 {
+    color: #ffffff !important;
     margin: 10px 0;
     padding: 0;
     border: none;
@@ -56,6 +57,7 @@ author_profile: false
   }
 
   .timeline-item p {
+    color: #ffffff;
     margin-bottom: 0;
     opacity: 0.85;
   }
