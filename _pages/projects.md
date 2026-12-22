@@ -56,5 +56,5 @@ author_profile: false
   <p>
     Nexas/Nexassora is an AI-powered productivity app designed to help users organize tasks, manage ideas, and simplify their daily activities using an intelligent AI assistant.
   </p>
-  <a class="project-button" href="https://github.com/app-lab-studios" target="_blank" rel="noopener noreferrer">Visit App Lab Studios →</a>
+  <a class="project-button" href="https://github.com/app-lab-studios" target="_blank" rel="noopener noreferrer">Visit my project →</a>
 </div>
