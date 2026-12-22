@@ -9,13 +9,13 @@ author_profile: false
 
 Here are the books I have finished reading.
 
-## Book Title
+## Book Title: Harry Potter
 
-**Author:** Author's Name
+**Author:** Author's Name: J.K. Rowling
 
-**Date Finished:** Month, Year
+**Date Finished:** July, 2026
 
-
+Harry potter is about about the wizarding world where the main character "Harry Potter" faces many dangers while learning magic in the Hogwarts School Of Witch Craft and Wizardry.
 
 ---
 
