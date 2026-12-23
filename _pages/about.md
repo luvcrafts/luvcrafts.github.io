@@ -40,6 +40,4 @@ author_profile: false
   <a class="about-card" href="/about/goals/">My Goals</a>
   <a class="about-card" href="/about/why-this-website/">Why I Created This Website</a>
   <a class="about-card" href="/about/what-im-learning/">What I'm Learning</a>
-  <a class="about-card" href="/about/achievements/">Achievements</a>
-  <a class="about-card" href="/about/ideas/">Ideas</a>
 </div>
