@@ -20,5 +20,3 @@ I am an advanced student, i learn from my family and an academy called A Grade A
 
 
 
-### What I'm learning in school
-
