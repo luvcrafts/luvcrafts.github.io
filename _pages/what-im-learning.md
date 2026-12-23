@@ -11,11 +11,14 @@ Welcome to my learning journey! Here, I share what I am currently learning, the 
 
 ### what I'm learning at home
 
-I am a advanced student I learn from my family, which teaches me and I also go to a tutoring academy called A Grade Ahead.
 
-## I am learning
 
-- pemdas/order of operations
+
+
+
+
+
+
 
 ### What I'm learning in school
 
