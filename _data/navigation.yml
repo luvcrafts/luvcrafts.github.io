@@ -7,6 +7,8 @@ main:
     url: /hobbies/
   - title: "Books"
     url: /books/
+  - title: "Studies"
+    url: /about/what-im-learning/
   - title: "Projects"
     url: /projects/
   - title: "Timeline"
