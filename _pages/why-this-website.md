@@ -13,6 +13,5 @@ author_profile: false
 
 I like learning how things work.I use this website to document what I'm learning, share my projects, and explain interesting ideas in my own words.
 
-### My insperation
 
-https://www.premmehta.com/
+<a href="/about/" style="color: #00ff99 !important; text-decoration: none;">https://www.premmehta.com/</a>
