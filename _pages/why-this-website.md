@@ -15,4 +15,27 @@ I like learning how things work.I use this website to document what I'm learning
 
 ### my inspiration 
 
-<a href="/about/" style="color: #00ff99 !important; text-decoration: none;">https://www.premmehta.com/</a>
+<style>
+.custom-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: transparent;
+  color: #00ff99 !important;
+  border: 2px solid #00ff99;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.custom-button:hover {
+  background-color: #00ff99;
+  color: #000000 !important;
+  box-shadow: 0 0 15px #00ff99;
+  transform: translateY(-3px);
+}
+</style>
+
+<a href="www.premmehta.com" class="custom-button">
+  Prem Mehta's Website
+</a>
