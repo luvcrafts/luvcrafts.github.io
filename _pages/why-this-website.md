@@ -7,14 +7,12 @@ author_profile: false
 
 <a href="/about/" style="color: #00ff99 !important; text-decoration: none;">← Back to About</a>
 
-## My Inspiration
 
-when my brother created his own website that inspired me
 
-## My Purpose
+### Why I Built This Site
 
-so when i get older I remember my childhood and other people will know my interests and about me and will get inspired
+I like learning how things work.I use this website to document what I'm learning, share my projects, and explain interesting ideas in my own words.
 
-## My Future Plans
-to make my website better and add entertaining things
+### My insperation
 
+https://www.premmehta.com/
