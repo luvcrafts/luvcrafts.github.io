@@ -15,6 +15,7 @@ I like learning how things work.I use this website to document what I'm learning
 
 ### my inspiration 
 
+when my brother made his website "premmehta.com" i wanted to make my website 
 <style>
 .custom-button {
   display: inline-block;
