@@ -15,13 +15,14 @@
     inset: 0;
     width: 100%;
     height: 100%;
+    pointer-events: none;
   }
 
   #intro-skip {
     position: absolute;
     top: 20px;
     right: 20px;
-    z-index: 2;
+    z-index: 3;
     padding: 12px 20px;
     border: 1px solid #00ff99;
     border-radius: 30px;
@@ -35,50 +36,47 @@
   #intro-title-screen {
     position: absolute;
     inset: 0;
+    z-index: 2;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 35px;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.8s ease;
-  }
-
-  #intro-title-screen.visible {
-    opacity: 1;
-    visibility: visible;
+    pointer-events: none;
   }
 
   #intro-name {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(45px, 7vw, 100px);
-  font-weight: 400;
-  letter-spacing: -2px;
-  color: #ffffff;
-  text-align: center;
-  text-shadow: 0 0 15px #000000,
-               0 0 30px #000000;
-}
-  
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(45px, 7vw, 100px);
+    font-weight: 400;
+    letter-spacing: -2px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow:
+      0 0 15px #000000,
+      0 0 30px #000000;
+  }
+
   #intro-enter {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 65px;
     height: 65px;
+    padding: 0;
     border: 2px solid #00ff99;
     border-radius: 50%;
-    background: transparent;
+    background: #000000;
     color: #00ff99;
     font-size: 32px;
     cursor: pointer;
+    pointer-events: auto;
     transition: 0.3s;
   }
 
   #intro-enter:hover,
   #intro-skip:hover {
-    background: rgba(0, 255, 153, 0.12);
+    background: #003322;
     box-shadow: 0 0 20px rgba(0, 255, 153, 0.5);
   }
 
@@ -86,6 +84,7 @@
     position: absolute;
     bottom: 0;
     left: 0;
+    z-index: 3;
     height: 2px;
     width: 0;
     background: #00ff99;
@@ -95,15 +94,14 @@
 <script>
 (function () {
 
-  // Only display the intro on the homepage.
   if (window.location.pathname !== "/") return;
 
-  // Only display once per browser session.
   try {
     if (sessionStorage.getItem("luvIntroSeen")) return;
   } catch (error) {}
 
   const intro = document.createElement("div");
+
   intro.id = "cinematic-intro";
   intro.setAttribute("role", "dialog");
   intro.setAttribute("aria-modal", "true");
@@ -112,16 +110,21 @@
   intro.innerHTML = `
     <canvas id="intro-canvas" aria-hidden="true"></canvas>
 
-    <button id="intro-skip">
+    <button id="intro-skip" type="button">
       Skip Intro →
     </button>
 
-    <div id="intro-title-screen" class="visible">
+    <div id="intro-title-screen">
+
       <div id="intro-name">Luv Mehta</div>
 
-      <button id="intro-enter" aria-label="Enter website">
+      <button
+        id="intro-enter"
+        type="button"
+        aria-label="Enter website">
         →
       </button>
+
     </div>
 
     <div id="intro-progress"></div>
@@ -134,7 +137,7 @@
 
   const canvas = document.getElementById("intro-canvas");
   const ctx = canvas.getContext("2d");
-  const title = document.getElementById("intro-title-screen");
+
   const progress = document.getElementById("intro-progress");
   const skip = document.getElementById("intro-skip");
   const enter = document.getElementById("intro-enter");
@@ -148,6 +151,7 @@
   function closeIntro() {
 
     if (finished) return;
+
     finished = true;
 
     cancelAnimationFrame(animationFrame);
@@ -159,9 +163,16 @@
     intro.style.opacity = "0";
     intro.style.pointerEvents = "none";
 
+    enter.style.pointerEvents = "none";
+    enter.disabled = true;
+    skip.disabled = true;
+
     setTimeout(function () {
+
       intro.remove();
+
       document.body.style.overflow = originalOverflow;
+
     }, 800);
   }
 
@@ -169,28 +180,28 @@
   enter.addEventListener("click", closeIntro);
 
   intro.addEventListener("keydown", function (event) {
-    if (event.key === "Escape") closeIntro();
+
+    if (event.key === "Escape") {
+      closeIntro();
+    }
 
     if (event.key === "Tab") {
+
       event.preventDefault();
 
-      if (title.classList.contains("visible")) {
-        if (document.activeElement === skip) {
-          enter.focus();
-        } else {
-          skip.focus();
-        }
+      if (document.activeElement === skip) {
+        enter.focus();
       } else {
         skip.focus();
       }
     }
   });
 
-  function showTitle() {
+  function finishAnimation() {
+
     canvas.style.display = "none";
-    title.classList.add("visible");
+
     progress.style.width = "100%";
-    enter.focus();
   }
 
   function animate(now) {
@@ -201,12 +212,16 @@
 
     const width = window.innerWidth;
     const height = window.innerHeight;
-    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+
+    const ratio = Math.min(
+      window.devicePixelRatio || 1, 2
+    );
 
     if (
       canvas.width !== Math.round(width * ratio) ||
       canvas.height !== Math.round(height * ratio)
     ) {
+
       canvas.width = Math.round(width * ratio);
       canvas.height = Math.round(height * ratio);
     }
@@ -217,7 +232,9 @@
     ctx.fillRect(0, 0, width, height);
 
     if (time >= 5) {
-      showTitle();
+
+      finishAnimation();
+
       return;
     }
 
@@ -228,14 +245,18 @@
     );
 
     ctx.save();
+
     ctx.translate(width / 2, height / 2);
 
-    const maximumRadius = Math.hypot(width, height) * 1.4;
+    const maximumRadius =
+      Math.hypot(width, height) * 1.4;
 
     for (let i = 0; i < 150; i++) {
 
       const n = i - ((time * 13) % 1);
-      const radius = maximumRadius * Math.exp(-n * 0.061);
+
+      const radius =
+        maximumRadius * Math.exp(-n * 0.061);
 
       const rotation =
         -Math.PI / 2 + n * 0.044 - time * 0.48;
@@ -244,7 +265,8 @@
 
       for (let j = 0; j < 5; j++) {
 
-        const angle = rotation + j * Math.PI * 2 / 5;
+        const angle =
+          rotation + j * Math.PI * 2 / 5;
 
         const x = radius * Math.cos(angle);
         const y = radius * Math.sin(angle);
@@ -260,7 +282,10 @@
 
       ctx.globalAlpha = fade * Math.min(
         1,
-        Math.pow(radius / (Math.min(width, height) * 0.65), 0.65)
+        Math.pow(
+          radius / (Math.min(width, height) * 0.65),
+          0.65
+        )
       );
 
       ctx.strokeStyle = "#00ff00";
@@ -275,17 +300,23 @@
 
     ctx.restore();
 
-    progress.style.width = Math.min(100, time * 20) + "%";
+    progress.style.width =
+      Math.min(100, time * 20) + "%";
 
     animationFrame = requestAnimationFrame(animate);
   }
 
   if (
     !ctx ||
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches
   ) {
-    showTitle();
+
+    finishAnimation();
+
   } else {
+
     animationFrame = requestAnimationFrame(animate);
   }
 
