@@ -51,14 +51,16 @@
   }
 
   #intro-name {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(45px, 7vw, 100px);
-    font-weight: 400;
-    letter-spacing: -2px;
-    color: #ffffff;
-    text-align: center;
-  }
-
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(45px, 7vw, 100px);
+  font-weight: 400;
+  letter-spacing: -2px;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 0 0 15px #000000,
+               0 0 30px #000000;
+}
+  
   #intro-enter {
     display: flex;
     align-items: center;
@@ -114,7 +116,7 @@
       Skip Intro →
     </button>
 
-    <div id="intro-title-screen">
+    <div id="intro-title-screen" class="visible">
       <div id="intro-name">Luv Mehta</div>
 
       <button id="intro-enter" aria-label="Enter website">
