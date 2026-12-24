@@ -9,10 +9,12 @@ author_profile: false
 
 I am an advanced student, i learn from my family and an academy called A Grade Ahead. here I share what I am currently learning, the skills I am developing, and my progress.
 
+## Programming
+[Python Projects](https://www.luvmehta.com/post-python-coding/)
 
-## ENGLISH
+## Mathematics
 
-## MATH
+## English
 
 
 
