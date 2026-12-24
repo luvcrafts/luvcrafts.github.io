@@ -1,0 +1,115 @@
+<style>
+  #mouse-spotlight {
+    position: fixed;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle,
+      rgba(0, 255, 153, 0.45),
+      rgba(0, 255, 153, 0.16) 35%,
+      transparent 72%
+    );
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 1000001;
+    opacity: 0;
+  }
+
+  .mouse-particle {
+    position: fixed;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #00ff99;
+    box-shadow:
+      0 0 8px #00ff99,
+      0 0 14px #00ff99;
+    pointer-events: none;
+    z-index: 1000000;
+    animation: mouse-particle-fade 0.7s linear forwards;
+  }
+
+  @keyframes mouse-particle-fade {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    to {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mouse-particle {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+(function () {
+
+  const spotlight = document.createElement("div");
+
+  spotlight.id = "mouse-spotlight";
+  spotlight.setAttribute("aria-hidden", "true");
+
+  document.body.appendChild(spotlight);
+
+  let lastParticle = 0;
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  );
+
+  document.addEventListener("pointermove", function (event) {
+
+    if (event.pointerType !== "mouse") return;
+
+    const x = event.clientX;
+    const y = event.clientY;
+
+    spotlight.style.left = x + "px";
+    spotlight.style.top = y + "px";
+    spotlight.style.opacity = "1";
+
+    if (reducedMotion.matches) return;
+
+    const now = performance.now();
+
+    if (now - lastParticle < 12) return;
+
+    lastParticle = now;
+
+    const particle = document.createElement("div");
+
+    particle.className = "mouse-particle";
+    particle.setAttribute("aria-hidden", "true");
+
+    particle.style.left = x + "px";
+    particle.style.top = y + "px";
+
+    document.body.appendChild(particle);
+
+    setTimeout(function () {
+      particle.remove();
+    }, 700);
+
+  });
+
+  document.documentElement.addEventListener(
+    "pointerleave",
+    function () {
+      spotlight.style.opacity = "0";
+    }
+  );
+
+  window.addEventListener("blur", function () {
+    spotlight.style.opacity = "0";
+  });
+
+})();
+</script>
