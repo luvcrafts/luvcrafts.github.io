@@ -37,6 +37,6 @@ when my brother made his website "premmehta.com" I wanted to make my website
 }
 </style>
 
-<a href="www.premmehta.com" class="custom-button">
+<a href="https://www.premmehta.com/" class="custom-button">
   Prem Mehta's Website
 </a>
